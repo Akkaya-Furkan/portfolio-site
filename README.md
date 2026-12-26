@@ -109,7 +109,7 @@ on main pushes and pull requests. Hosted results are available in
 The [Pages workflow](.github/workflows/pages.yml) is deliberately **inactive**:
 it has only a manual trigger and `if: ${{ false }}` on the deployment job.
 No Pages publication is performed. Enabling it requires a separately authorized
-workflow change and repository Pages configuration. The repository remains private.
+workflow change and repository Pages configuration. The repository is public.
 
 ## Limitations
 
